@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="author" content="" />
+	<meta name="keywords" content="" />
+	<meta name="description" content="Choose whether to pause or unsubscribe from Streamax marketing emails." />
+	<meta name="renderer" content="webkit" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+	<meta content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1" name="viewport" />
+	<title>Pause or Unsubscribe | Streamax</title>
+	<link rel="shortcut icon " type="images/x-icon" href="../white_headerFooter/img/favicon.ico">
+
+	<link rel="stylesheet" href="../white_headerFooter/css/swiper-bundle.min.css">
+	<link rel="stylesheet" href="../white_headerFooter/css/common.css">
+	<link rel="stylesheet" href="../white_headerFooter/css/header.css">
+	<link rel="stylesheet" href="../white_headerFooter/css/swiperBanner.css">
+	<link rel="stylesheet" href="../white_headerFooter/css/style.css">
+
+	<style>
+		@font-face {
+			font-family: "HarmonyOS Sans";
+			src: url("../white_headerFooter/css/HarmonyOS_Sans_Regular.ttf") format("truetype");
+			font-style: normal;
+			font-weight: 400;
+			font-display: swap;
+		}
+
+		:root {
+			--preference-navy: #102a52;
+			--preference-lime: #abcd01;
+			--preference-text: #24364d;
+			--preference-muted: #5a6b80;
+			--preference-border: #dbe3ea;
+			--preference-page: #eef2f5;
+			--preference-surface: #ffffff;
+			--preference-danger: #9d2f2f;
+			--preference-radius: 6px;
+		}
+
+		.preference-page,
+		.preference-page * {
+			box-sizing: border-box;
+		}
+
+		.preference-page {
+			width: 100%;
+			max-width: 100vw;
+			min-height: 100dvh;
+			overflow-x: hidden;
+			padding: 166px 20px 72px;
+			background: linear-gradient(180deg, var(--preference-page) 0%, var(--preference-page) 58%, #e7ebee 82%, #f0f0f0 100%) top / 100% 100vh no-repeat, #f0f0f0;
+			color: var(--preference-text);
+			font-family: "HarmonyOS Sans", Arial, Helvetica, sans-serif;
+		}
+
+		@media (min-width: 1301px) {
+			.staticHeader .header .nav li:nth-child(4) {
+				margin-right: 6px;
+			}
+
+			.staticHeader .header .nav li:nth-child(5) {
+				margin-left: 6px;
+			}
+		}
+
+		.preference-page + .footer {
+			margin-top: 0;
+			padding-top: 150px;
+			background: #f0f0f0;
+		}
+
+		.preference-shell {
+			width: 100%;
+			min-width: 0;
+			max-width: 640px;
+			margin: 0 auto;
+			padding: 48px;
+			background: var(--preference-surface);
+			border: 1px solid rgba(16, 42, 82, 0.08);
+			border-radius: var(--preference-radius);
+			box-shadow: 0 12px 32px rgba(16, 42, 82, 0.06);
+		}
+
+		.preference-page h1,
+		.preference-page h2,
+		.preference-page p,
+		.preference-page fieldset {
+			margin-top: 0;
+		}
+
+		.preference-page h1,
+		.preference-page h2,
+		.preference-page p {
+			overflow-wrap: anywhere;
+		}
+
+		.preference-page h1 {
+			margin-bottom: 14px;
+			color: var(--preference-navy);
+			font-size: clamp(30px, 5vw, 40px);
+			font-weight: 700;
+			letter-spacing: -0.025em;
+			line-height: 1.15;
+		}
+
+		.preference-intro {
+			margin-bottom: 28px;
+			color: var(--preference-text);
+			font-size: 16px;
+			line-height: 1.65;
+		}
+
+		.identity-block {
+			display: flex;
+			align-items: flex-end;
+			justify-content: space-between;
+			gap: 20px;
+			margin-bottom: 36px;
+			padding: 16px 18px;
+			background: #f5f8fa;
+			border-left: 3px solid var(--preference-lime);
+			border-radius: var(--preference-radius);
+		}
+
+		.identity-copy {
+			min-width: 0;
+		}
+
+		.identity-label {
+			display: block;
+			margin-bottom: 3px;
+			color: var(--preference-muted);
+			font-size: 13px;
+			line-height: 1.4;
+		}
+
+		.identity-email {
+			display: block;
+			overflow-wrap: anywhere;
+			color: var(--preference-navy);
+			font-size: 16px;
+			font-weight: 700;
+			line-height: 1.45;
+		}
+
+		.preference-page a {
+			color: var(--preference-navy);
+		}
+
+		.text-link {
+			flex: 0 0 auto;
+			font-size: 14px;
+			font-weight: 600;
+			line-height: 1.5;
+			text-decoration: underline;
+			text-underline-offset: 3px;
+		}
+
+		.preference-section h2 {
+			margin-bottom: 10px;
+			color: var(--preference-navy);
+			font-size: 23px;
+			font-weight: 700;
+			line-height: 1.3;
+		}
+
+		.section-copy {
+			margin-bottom: 24px;
+			color: var(--preference-muted);
+			font-size: 15px;
+			line-height: 1.65;
+		}
+
+		.duration-fieldset {
+			min-width: 0;
+			margin-bottom: 22px;
+			padding: 0;
+			border: 0;
+		}
+
+		.duration-fieldset legend {
+			width: 100%;
+			margin-bottom: 13px;
+			padding: 0;
+			color: var(--preference-text);
+			font-size: 15px;
+			font-weight: 700;
+			line-height: 1.5;
+		}
+
+		.duration-grid {
+			display: grid;
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+			gap: 12px;
+		}
+
+		.duration-option {
+			position: relative;
+		}
+
+		.duration-option input {
+			position: absolute;
+			top: 18px;
+			left: 16px;
+			width: 18px;
+			height: 18px;
+			margin: 0;
+			accent-color: var(--preference-navy);
+			cursor: pointer;
+		}
+
+		.duration-option label {
+			display: flex;
+			min-height: 54px;
+			align-items: center;
+			padding: 12px 16px 12px 46px;
+			color: var(--preference-text);
+			border: 1px solid var(--preference-border);
+			border-radius: var(--preference-radius);
+			cursor: pointer;
+			font-size: 15px;
+			font-weight: 600;
+			line-height: 1.4;
+			transition: border-color 160ms ease, background-color 160ms ease, transform 160ms ease, box-shadow 160ms ease;
+		}
+
+		.duration-option label:hover {
+			border-color: #aebdcc;
+		}
+
+		@media (prefers-reduced-motion: no-preference) {
+			.duration-option label:hover {
+				transform: scale(1.015);
+				box-shadow: 0 4px 12px rgba(16, 42, 82, 0.08);
+			}
+		}
+
+		.duration-option input:checked + label {
+			background: #f4f8e9;
+			border-color: #7c9700;
+			color: var(--preference-navy);
+		}
+
+		.duration-option input:focus-visible + label {
+			outline: 3px solid rgba(16, 42, 82, 0.24);
+			outline-offset: 2px;
+		}
+
+		.action-button,
+		.return-button {
+			display: inline-flex;
+			width: 100%;
+			min-height: 48px;
+			align-items: center;
+			justify-content: center;
+			padding: 13px 22px;
+			border-radius: var(--preference-radius);
+			font-family: inherit;
+			font-size: 15px;
+			font-weight: 700;
+			line-height: 1.35;
+			text-align: center;
+			text-decoration: none;
+			cursor: pointer;
+			transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, transform 80ms ease;
+		}
+
+		.action-button:active,
+		.return-button:active {
+			transform: translateY(1px);
+		}
+
+		.action-button:focus-visible,
+		.return-button:focus-visible,
+		.text-link:focus-visible,
+		.privacy-copy a:focus-visible {
+			outline: 3px solid rgba(171, 205, 1, 0.7);
+			outline-offset: 3px;
+		}
+
+		.primary-button {
+			color: var(--preference-navy);
+			background: var(--preference-surface);
+			border: 1px solid var(--preference-navy);
+		}
+
+		.primary-button:hover:not(:disabled) {
+			color: #ffffff;
+			background: var(--preference-navy);
+			border-color: var(--preference-navy);
+		}
+
+		.primary-button:disabled {
+			color: #7c8898;
+			background: #e3e8ed;
+			border-color: #e3e8ed;
+			cursor: not-allowed;
+		}
+
+		.secondary-button {
+			color: var(--preference-navy);
+			background: var(--preference-surface);
+			border: 1px solid var(--preference-navy);
+		}
+
+		.secondary-button:hover:not(:disabled) {
+			color: #ffffff;
+			background: var(--preference-navy);
+		}
+
+		.action-button[aria-busy="true"] {
+			cursor: progress;
+		}
+
+		.button-label {
+			display: inline-block;
+			min-width: 1px;
+		}
+
+		.helper-copy,
+		.optional-preference-link {
+			margin: 13px 0 0;
+			color: var(--preference-muted);
+			font-size: 13px;
+			line-height: 1.55;
+			text-align: center;
+		}
+
+		.optional-preference-link[hidden] {
+			display: none;
+		}
+
+		.preference-divider {
+			display: grid;
+			grid-template-columns: 1fr auto 1fr;
+			align-items: center;
+			gap: 14px;
+			margin: 34px 0;
+			color: var(--preference-muted);
+			font-size: 13px;
+			line-height: 1;
+			text-transform: lowercase;
+		}
+
+		.preference-divider::before,
+		.preference-divider::after {
+			height: 1px;
+			background: var(--preference-border);
+			content: "";
+		}
+
+		.transactional-copy {
+			margin: 13px 0 0;
+			color: var(--preference-muted);
+			font-size: 13px;
+			line-height: 1.55;
+			text-align: center;
+		}
+
+		@media (min-width: 601px) {
+			.transactional-copy {
+				font-size: 12px;
+				white-space: nowrap;
+			}
+		}
+
+		.form-message {
+			min-height: 20px;
+			margin: 12px 0 0;
+			color: var(--preference-danger);
+			font-size: 13px;
+			line-height: 1.5;
+			text-align: center;
+		}
+
+		.form-message:empty {
+			margin-top: 0;
+		}
+
+		.privacy-copy {
+			margin: 36px 0 0;
+			padding-top: 22px;
+			color: var(--preference-muted);
+			border-top: 1px solid var(--preference-border);
+			font-size: 12px;
+			line-height: 1.65;
+			text-align: center;
+		}
+
+		.privacy-copy a {
+			font-weight: 600;
+			text-decoration: underline;
+			text-underline-offset: 3px;
+		}
+
+		.result-view {
+			display: none;
+			min-height: 500px;
+			align-items: center;
+		}
+
+		.result-view.is-visible {
+			display: flex;
+		}
+
+		.result-content {
+			width: 100%;
+		}
+
+		.result-marker {
+			width: 48px;
+			height: 5px;
+			margin-bottom: 24px;
+			background: var(--preference-lime);
+			border-radius: var(--preference-radius);
+		}
+
+		.result-view h2 {
+			margin-bottom: 14px;
+			color: var(--preference-navy);
+			font-size: clamp(28px, 5vw, 36px);
+			font-weight: 700;
+			letter-spacing: -0.02em;
+			line-height: 1.2;
+		}
+
+		.result-body,
+		.result-supporting {
+			color: var(--preference-text);
+			font-size: 16px;
+			line-height: 1.65;
+		}
+
+		.result-supporting {
+			margin-bottom: 26px;
+			color: var(--preference-muted);
+			font-size: 14px;
+		}
+
+		.return-button {
+			margin-top: 8px;
+			color: var(--preference-navy);
+			background: var(--preference-surface);
+			border: 1px solid var(--preference-navy);
+		}
+
+		.return-button:hover {
+			color: #ffffff;
+			background: var(--preference-navy);
+			border-color: var(--preference-navy);
+		}
+
+		.retry-button {
+			margin-top: 8px;
+		}
+
+		[hidden] {
+			display: none !important;
+		}
+
+		.sr-only {
+			position: absolute;
+			width: 1px;
+			height: 1px;
+			padding: 0;
+			margin: -1px;
+			overflow: hidden;
+			clip: rect(0, 0, 0, 0);
+			white-space: nowrap;
+			border: 0;
+		}
+
+		@media (max-width: 1200px) {
+			.preference-page {
+				padding-top: 116px;
+			}
+		}
+
+		@media (max-width: 600px) {
+			.preference-page {
+				width: 100vw;
+				max-width: 100vw;
+				padding: 92px 20px 48px;
+			}
+
+			.preference-shell {
+				width: calc(100vw - 40px);
+				max-width: calc(100vw - 40px);
+				padding: 32px 20px;
+			}
+
+			.preference-page h1 {
+				font-size: 30px;
+			}
+
+			.identity-block {
+				align-items: flex-start;
+				flex-direction: column;
+				gap: 8px;
+			}
+
+			.duration-grid {
+				grid-template-columns: 1fr;
+			}
+
+			.preference-section h2 {
+				font-size: 21px;
+			}
+
+			.result-view {
+				min-height: 420px;
+			}
+		}
+
+		@media (prefers-reduced-motion: reduce) {
+			.preference-page *,
+			.preference-page *::before,
+			.preference-page *::after {
+				scroll-behavior: auto !important;
+				transition-duration: 0.01ms !important;
+			}
+		}
+	</style>
+</head>
+
+<body class="staticHeader ">
+
+<header class="header">
+    <div class="wrap1600 cf">
+        <div class="logo flex alignCenter"><a href="/"><img src="../white_headerFooter/img/logo.png" class="b_logo" alt="ruiming"><img src="../white_headerFooter/img/logow.png" class="w_logo" alt="ruiming"></a></div>
+        <div class="right cf">
+            <nav class="nav_con">
+                <ul class="nav cf">
+                    <li>
+                        <div class="TWnav"><a href="/"><q>Home</q></a></div>
+                    </li>
+                    
+                    <li>
+                        <div class="TWnav"><a href="/category/solutions.html" target="_self"><q>Solutions</q><span></span></a><div class="TWnavBtn"></div></div>
+                        
+                        <div class="erNav">
+                            
+                                
+                            <a class="fnt16" href="/category/solutions.html" target="_self">About Solution</a>
+                                
+                            <a class="fnt16" href="/category/trucking-solution.html" target="_self">Trucking Solution</a>
+                                
+                            <a class="fnt16" href="/category/public-transit-solution.html" target="_self">Public Transit Solution</a>
+                                
+                            <a class="fnt16" href="/category/school-bus-solution.html" target="_self">School Bus Solution</a>
+                                
+                            <a class="fnt16" href="/category/taxi-solution.html" target="_self">Taxi Solution</a>
+                                
+                            <a class="fnt16" href="/category/mining-solution.html" target="_self">Mining Solution</a>
+                                
+                            <a class="fnt16" href="/category/oem-solution.html" target="_self">OEM Solution</a>
+                                
+                            
+                        </div>
+                        
+                        <div class="mo_nav cf">
+                            
+                            <div class="p">
+                                <div class="THnav"><a href="/category/solutions.html" target="_self">About Solution</a><div class="THnavBtn"></div></div>
+
+                            </div>
+                            <div class="p">
+                                <div class="THnav"><a href="/category/trucking-solution.html" target="_self">Trucking Solution</a><div class="THnavBtn"></div></div>
+
+                            </div>
+                            <div class="p">
+                                <div class="THnav"><a href="/category/public-transit-solution.html" target="_self">Public Transit Solution</a><div class="THnavBtn"></div></div>
+
+                            </div>
+                            <div class="p">
+                                <div class="THnav"><a href="/category/school-bus-solution.html" target="_self">School Bus Solution</a><div class="THnavBtn"></div></div>
+
+                            </div>
+                            <div class="p">
+                                <div class="THnav"><a href="/category/taxi-solution.html" target="_self">Taxi Solution</a><div class="THnavBtn"></div></div>
+
+                            </div>
+                            <div class="p">
+                                <div class="THnav"><a href="/category/mining-solution.html" target="_self">Mining Solution</a><div class="THnavBtn"></div></div>
+
+                            </div>
+                            <div class="p">
+                                <div class="THnav"><a href="/category/oem-solution.html" target="_self">OEM Solution</a><div class="THnavBtn"></div></div>
+
+                            </div>
+                            
+                        </div>
+                    </li>
+                    <li>
+                        <div class="TWnav"><a href="/category/products.html" target="_self"><q>Products</q><span></span></a><div class="TWnavBtn"></div></div>
+                        
+                        <div class="erNav">
+                            
+                                
+                            <a class="fnt16" href="/category/products.html" target="_self">About Product</a>
+                                
+                            <a class="fnt16" href="/category/products-list.html" target="_self">View All Products</a>
+                                
+                            
+                        </div>
+                        
+                        <div class="mo_nav cf">
+                            
+                            <div class="p">
+                                <div class="THnav"><a href="/category/products.html" target="_self">About Product</a><div class="THnavBtn"></div></div>
+
+                            </div>
+                            <div class="p">
+                                <div class="THnav"><a href="/category/products-list.html" target="_self">View All Products</a><div class="THnavBtn"></div></div>
+
+                            </div>
+                            
+                        </div>
+                    </li>
+                    <li>
+                        <div class="TWnav"><a href="/category/technology.html" target="_self"><q>Technology</q><span></span></a><div class="TWnavBtn"></div></div>
+                        
+                        <div class="erNav">
+                            
+                                
+                            
+                        </div>
+                        
+                        <div class="mo_nav cf">
+                            
+                            
+                            
+                        </div>
+                    </li>
+                    <li>
+                        <div class="TWnav"><a href="/resources/blog.html" target="_self"><q>Resources</q><span></span></a><div class="TWnavBtn"></div></div>
+                        
+                        <div class="erNav">
+                            
+                                
+                            <a class="fnt16" href="/resources/company-news.html" target="_self">Company News</a>
+                                
+                            <a class="fnt16" href="/resources/blog.html" target="_self">Blog</a>
+                                
+                            <a class="fnt16" href="/resources/case.html" target="_self">Cases</a>
+                                
+                            <a class="fnt16" href="/resources/faq.html" target="_self">FAQ</a>
+                                
+                            
+                        </div>
+                        
+                        <div class="mo_nav cf">
+                            
+                            <div class="p">
+                                <div class="THnav"><a href="/resources/company-news.html" target="_self">Company News</a><div class="THnavBtn"></div></div>
+
+                            </div>
+                            <div class="p">
+                                <div class="THnav"><a href="/resources/blog.html" target="_self">Blog</a><div class="THnavBtn"></div></div>
+
+                            </div>
+                            <div class="p">
+                                <div class="THnav"><a href="/resources/case.html" target="_self">Cases</a><div class="THnavBtn"></div></div>
+
+                            </div>
+                            <div class="p">
+                                <div class="THnav"><a href="/resources/faq.html" target="_self">FAQ</a><div class="THnavBtn"></div></div>
+
+                            </div>
+                            
+                        </div>
+                    </li>
+                    <li>
+                        <div class="TWnav"><a href="/category/about.html" target="_self"><q>About</q><span></span></a><div class="TWnavBtn"></div></div>
+                        
+                        <div class="erNav">
+                            
+                                
+                            <a class="fnt16" href="/category/about.html" target="_self">About Us</a>
+                                
+                            <a class="fnt16" href="/about/events.html" target="_self">Events</a>
+                                
+                            
+                        </div>
+                        
+                        <div class="mo_nav cf">
+                            
+                            <div class="p">
+                                <div class="THnav"><a href="/category/about.html" target="_self">About Us</a><div class="THnavBtn"></div></div>
+
+                            </div>
+                            <div class="p">
+                                <div class="THnav"><a href="/about/events.html" target="_self">Events</a><div class="THnavBtn"></div></div>
+
+                            </div>
+                            
+                        </div>
+                    </li>
+                     
+                </ul>
+
+                <div class="nav-submenu__cover"></div>
+            </nav>
+            
+            <div class="lang_search flex alignCenter">
+                <div class="lang cf mode_btn flex justifyCenter">
+                    <a href="/category/contactform.html">
+                    <span>Get in Touch</span>
+                    <div class="frame-animation"></div>
+                    </a>
+                </div>
+                <div class="change">
+                    <svg t="1764158970741" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="2883" width="256" height="256"><path d="M523.377778 955.733333C278.755556 955.733333 79.644444 756.622222 79.644444 512c0-244.622222 199.111111-443.733333 443.733334-443.733333S967.111111 267.377778 967.111111 512c0 244.622222-199.111111 443.733333-443.733333 443.733333z m0-849.54074C299.614815 106.192593 117.57037 288.237037 117.57037 512c0 223.762963 182.044444 405.807407 405.807408 405.807407C747.140741 917.807407 929.185185 735.762963 929.185185 512c0-223.762963-182.044444-405.807407-405.807407-405.807407z" fill="" p-id="2884"></path><path d="M523.377778 955.733333c-127.051852 0-225.659259-195.318519-225.659259-443.733333 0-248.414815 98.607407-443.733333 225.659259-443.733333S749.037037 263.585185 749.037037 512c0 248.414815-100.503704 443.733333-225.659259 443.733333z m0-849.54074c-102.4 0-187.733333 185.837037-187.733334 405.807407 0 219.97037 85.333333 405.807407 187.733334 405.807407s187.733333-185.837037 187.733333-405.807407c0-219.97037-87.22963-405.807407-187.733333-405.807407z" fill="" p-id="2885"></path><path d="M523.377778 352.711111c-117.57037 0-235.140741-30.340741-339.437037-87.22963-9.481481-5.688889-13.274074-17.066667-7.585185-26.548148 5.688889-9.481481 17.066667-13.274074 26.548148-7.585185 96.711111 53.096296 208.592593 81.540741 320.474074 81.540741 113.777778 0 223.762963-28.444444 322.37037-83.437037 9.481481-5.688889 20.859259-1.896296 26.548148 7.585185 5.688889 9.481481 1.896296 20.859259-7.585185 26.548148-104.296296 58.785185-221.866667 89.125926-341.333333 89.125926zM197.214815 805.925926c-7.585185 0-13.274074-3.792593-17.066667-9.481482-5.688889-9.481481-1.896296-20.859259 7.585185-26.548148 102.4-54.992593 218.074074-85.333333 333.748148-85.333333 115.674074 0 231.348148 28.444444 333.748149 83.437037 9.481481 5.688889 13.274074 17.066667 7.585185 26.548148-5.688889 9.481481-17.066667 13.274074-26.548148 7.585185-96.711111-53.096296-204.8-79.644444-314.785186-79.644444-109.985185 0-219.97037 28.444444-316.681481 79.644444-1.896296 3.792593-3.792593 3.792593-7.585185 3.792593z" fill="" p-id="2886"></path><path d="M948.148148 534.755556H98.607407c-11.377778 0-18.962963-7.585185-18.962963-18.962963s7.585185-18.962963 18.962963-18.962963H948.148148c11.377778 0 18.962963 7.585185 18.962963 18.962963s-9.481481 18.962963-18.962963 18.962963z" fill="" p-id="2887"></path></svg>
+                    <div class="change_con">
+                        <a href="https://cn.streamax.com/" target="_blank">中文</a>
+                        <a href="https://jp.streamax.com/" target="_blank">にほんご</a>
+                    </div>
+                </div>
+                <div class="search cf" style="display:none;">
+                    <a href="javascript:;"><svg t="1755748336078" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="9567"><path d="M415.59889935 818.40673751c-103.69194019 0-207.38388041-39.48836529-286.31642412-118.42090898-157.86508737-157.87981634-157.86508737-414.78248979 0-572.66230613 157.85035841-157.85035841 414.76776082-157.90927428 572.64757719 0 157.86508737 157.87981634 157.86508737 414.78248979 0 572.66230613-78.93254368 78.93254368-182.63921287 118.42090898-286.33115307 118.42090898z m0-725.22496474c-82.09927197 0-164.21327292 31.25487175-226.70828746 93.74988629-125.00475803 125.00475803-125.00475803 328.44127481 0 453.44603281 125.01948701 124.9753001 328.41181686 125.03421596 453.43130386 0 125.00475803-125.00475803 125.00475803-328.44127481 0-453.44603281-62.5097435-62.49501453-144.60901547-93.74988627-226.7230164-93.74988629z" fill="#333333" p-id="9568"></path><path d="M973.48804978 1013.69813456c-10.78160515 0-21.57793927-4.10938229-29.79670383-12.34287584L658.31757585 715.95203069c-16.46698708-16.46698708-16.46698708-43.14114955 0-59.60813666s43.14114955-16.46698708 59.60813665 0l285.37377009 285.38849908c16.46698708 16.46698708 16.46698708 43.14114955 0 59.60813663a42.07329932 42.07329932 0 0 1-29.81143281 12.35760482z" fill="#333333" p-id="9569"></path></svg></a>
+                </div>
+            </div>
+            <div class="nav_btn"><span></span></div>
+        </div>
+    </div>
+    <!-- pc端搜索框 -->
+    <div class="search-drop-down">
+        <div class="search-wrapper">
+            <span><a href="javascript:;" id="search-btn"><svg t="1755748336078" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="9567"><path d="M415.59889935 818.40673751c-103.69194019 0-207.38388041-39.48836529-286.31642412-118.42090898-157.86508737-157.87981634-157.86508737-414.78248979 0-572.66230613 157.85035841-157.85035841 414.76776082-157.90927428 572.64757719 0 157.86508737 157.87981634 157.86508737 414.78248979 0 572.66230613-78.93254368 78.93254368-182.63921287 118.42090898-286.33115307 118.42090898z m0-725.22496474c-82.09927197 0-164.21327292 31.25487175-226.70828746 93.74988629-125.00475803 125.00475803-125.00475803 328.44127481 0 453.44603281 125.01948701 124.9753001 328.41181686 125.03421596 453.43130386 0 125.00475803-125.00475803 125.00475803-328.44127481 0-453.44603281-62.5097435-62.49501453-144.60901547-93.74988627-226.7230164-93.74988629z" fill="#ffffff" p-id="9568"></path><path d="M973.48804978 1013.69813456c-10.78160515 0-21.57793927-4.10938229-29.79670383-12.34287584L658.31757585 715.95203069c-16.46698708-16.46698708-16.46698708-43.14114955 0-59.60813666s43.14114955-16.46698708 59.60813665 0l285.37377009 285.38849908c16.46698708 16.46698708 16.46698708 43.14114955 0 59.60813663a42.07329932 42.07329932 0 0 1-29.81143281 12.35760482z" fill="#ffffff" p-id="9569"></path></svg></a></span>
+            <div class="search-input">
+                <input id="search" type="text" placeholder="Search..." name="question" autocomplete="off">
+                <div class="errorMsg">检测到并清除了危险字符！</div>
+            </div>
+            <span id="close"><svg t="1755765834589" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="10614"><path d="M585.412525 512.594747L973.601616 124.418586c19.600808-19.600808 19.600808-51.898182 0-71.49899l-2.120404-2.120404c-19.600808-19.600808-51.898182-19.600808-71.49899 0L511.793131 439.518384 123.61697 50.799192c-19.600808-19.600808-51.898182-19.600808-71.49899 0l-2.120404 2.120404c-20.11798 19.600808-20.11798 51.898182 0 71.49899l388.189091 388.189091L49.997576 900.783838c-19.587879 19.600808-19.587879 51.898182 0 71.49899l2.120404 2.120404c19.600808 19.600808 51.898182 19.600808 71.49899 0L511.793131 586.214141l388.189091 388.176162c19.600808 19.600808 51.898182 19.600808 71.49899 0l2.120404-2.120404c19.600808-19.600808 19.600808-51.898182 0-71.49899L585.412525 512.594747z m0 0" p-id="10615" fill="#ffffff"></path></svg></span>
+        </div>
+    </div>
+</header>
+
+<main class="preference-page" id="main-content">
+	<section class="preference-shell" aria-labelledby="page-title">
+		<div id="preference-form-view">
+			<h1 id="page-title" tabindex="-1">Pause or unsubscribe from Streamax marketing emails</h1>
+			<p class="preference-intro">Choose whether to pause Streamax marketing emails temporarily or unsubscribe from all marketing emails.</p>
+
+			<div class="identity-block">
+				<div class="identity-copy">
+					<span class="identity-label">Email address</span>
+					<strong class="identity-email">{{masked_email_address}}</strong>
+				</div>
+			</div>
+
+			<form id="preference-form" novalidate>
+				<section class="preference-section" aria-labelledby="pause-heading">
+					<h2 id="pause-heading">Pause Marketing Emails</h2>
+					<p class="section-copy">Marketing emails will resume automatically after the period you choose.</p>
+
+					<fieldset class="duration-fieldset">
+						<legend>How long would you like to pause?</legend>
+						<div class="duration-grid">
+							<div class="duration-option">
+								<input type="radio" id="pause-1" name="pause_duration" value="1_month">
+								<label for="pause-1">1 month</label>
+							</div>
+							<div class="duration-option">
+								<input type="radio" id="pause-3" name="pause_duration" value="3_months">
+								<label for="pause-3">3 months</label>
+							</div>
+							<div class="duration-option">
+								<input type="radio" id="pause-6" name="pause_duration" value="6_months">
+								<label for="pause-6">6 months</label>
+							</div>
+							<div class="duration-option">
+								<input type="radio" id="pause-12" name="pause_duration" value="12_months">
+								<label for="pause-12">12 months</label>
+							</div>
+						</div>
+					</fieldset>
+
+					<button class="action-button primary-button" id="pause-button" type="submit" disabled>
+						<span class="button-label">Pause Marketing Emails</span>
+					</button>
+					<p class="optional-preference-link" id="optional-preference-link" hidden>
+						<a class="text-link" id="manage-preferences-link" href="{{preference_center_url}}">Choose the updates you receive instead</a>
+					</p>
+				</section>
+
+				<div class="preference-divider" aria-hidden="true">or</div>
+
+				<section class="preference-section" aria-labelledby="unsubscribe-heading">
+					<h2 id="unsubscribe-heading">Unsubscribe from Marketing Emails</h2>
+					<p class="section-copy">You will no longer receive product updates, industry insights, customer stories, event invitations, or other Streamax marketing emails.</p>
+					<button class="action-button secondary-button" id="unsubscribe-button" type="button">
+						<span class="button-label">Unsubscribe</span>
+					</button>
+					<p class="transactional-copy">Essential service or transactional communications may still be sent where applicable.</p>
+				</section>
+
+				<p class="form-message" id="form-message" role="alert"></p>
+			</form>
+
+			<p class="privacy-copy">Streamax will process your information to manage your communication preferences in accordance with our <a href="https://www.streamax.com/privacy.html" target="_blank" rel="noopener noreferrer">Streamax Privacy Policy</a>.</p>
+		</div>
+
+		<div class="result-view" id="pause-success" role="status" aria-live="polite" aria-labelledby="pause-success-title" tabindex="-1">
+			<div class="result-content">
+				<div class="result-marker" aria-hidden="true"></div>
+				<h2 id="pause-success-title">Your Streamax marketing emails are paused.</h2>
+				<p class="result-body">We won’t send you marketing emails until <strong id="resume-date">{{resume_date}}</strong>. You can change your preferences at any time.</p>
+				<a class="return-button" href="https://www.streamax.com">Return to Streamax</a>
+			</div>
+		</div>
+
+		<div class="result-view" id="unsubscribe-success" role="status" aria-live="polite" aria-labelledby="unsubscribe-success-title" tabindex="-1">
+			<div class="result-content">
+				<div class="result-marker" aria-hidden="true"></div>
+				<h2 id="unsubscribe-success-title">You’ve been unsubscribed.</h2>
+				<p class="result-body"><strong>{{masked_email_address}}</strong> will no longer receive Streamax marketing emails. It may take a short time for this change to be reflected across all systems.</p>
+				<p class="result-supporting">Essential service or transactional communications may still be sent where applicable.</p>
+				<a class="return-button" href="https://www.streamax.com">Return to Streamax</a>
+			</div>
+		</div>
+
+		<div class="result-view" id="error-view" role="alert" aria-live="assertive" aria-labelledby="error-title" tabindex="-1">
+			<div class="result-content">
+				<div class="result-marker" aria-hidden="true"></div>
+				<h2 id="error-title">We couldn’t update your preferences.</h2>
+				<p class="result-body">This link may have expired or has already been used. Please try again or contact <a href="mailto:{{support_email}}">{{support_email}}</a> for help.</p>
+				<button class="action-button secondary-button retry-button" id="retry-button" type="button">Try Again</button>
+			</div>
+		</div>
+
+		<div class="sr-only" id="status-announcer" aria-live="polite" aria-atomic="true"></div>
+	</section>
+</main>
+
+<footer class="footer pb50">
+	<div class="wrap1600">
+	<div class="footer_top flex flexWrap">
+		<div class="left">
+			<h3 class="fnt26">Contact Us</h3>
+			<dl class="mt45">
+				<dt class="fnt26 mb20">400-998-2970</dt>
+				<dd class="fnt16">6 Temasek Blvd, 35-02 Suntec Tower 4, Singapore 038986, Singapore, SG</dd>
+			</dl>
+		</div>
+		<div class="right flex flexWrap">
+		    
+			<dl>
+				<dt class="fnt26 mb45"><a href="/category/solutions.html" target="_self">Solutions</a></dt>
+				<dd class="fnt16">
+				    
+				        
+					<a href="/category/solutions.html" target="_self">About Solution</a>
+					
+					<a href="/category/trucking-solution.html" target="_self">Trucking Solution</a>
+					
+					<a href="/category/public-transit-solution.html" target="_self">Public Transit Solution</a>
+					
+					<a href="/category/school-bus-solution.html" target="_self">School Bus Solution</a>
+					
+					<a href="/category/taxi-solution.html" target="_self">Taxi Solution</a>
+					
+					<a href="/category/mining-solution.html" target="_self">Mining Solution</a>
+					
+					<a href="/category/oem-solution.html" target="_self">OEM Solution</a>
+					
+					
+				</dd>
+			</dl>
+			<dl>
+				<dt class="fnt26 mb45"><a href="/category/products.html" target="_self">Products</a></dt>
+				<dd class="fnt16">
+				    
+				        
+					<a href="/category/products.html" target="_self">About Product</a>
+					
+					<a href="/category/products-list.html" target="_self">View All Products</a>
+					
+					
+				</dd>
+			</dl>
+			<dl>
+				<dt class="fnt26 mb45"><a href="/category/technology.html" target="_self">Technology</a></dt>
+				<dd class="fnt16">
+				    
+				        
+					
+				</dd>
+			</dl>
+			<dl>
+				<dt class="fnt26 mb45"><a href="/resources/blog.html" target="_self">Resources</a></dt>
+				<dd class="fnt16">
+				    
+				        
+					<a href="/resources/company-news.html" target="_self">Company News</a>
+					
+					<a href="/resources/blog.html" target="_self">Blog</a>
+					
+					<a href="/resources/case.html" target="_self">Cases</a>
+					
+					<a href="/resources/faq.html" target="_self">FAQ</a>
+					
+					
+				</dd>
+			</dl>
+			<dl>
+				<dt class="fnt26 mb45"><a href="/category/about.html" target="_self">About</a></dt>
+				<dd class="fnt16">
+				    
+				        
+					<a href="/category/about.html" target="_self">About Us</a>
+					
+					<a href="/about/events.html" target="_self">Events</a>
+					
+					
+				</dd>
+			</dl>
+			 
+		</div>
+	</div>
+	<div class="footer_mind flex flexWrap alignCenter pt20 pb20 mt45">
+		<div class="left fnt22">You can also follow us on social media</div>
+		<div class="right flex flexWrap alignCenter">
+			<a href="https://www.linkedin.com/company/streamax-technology/" target="_blank"><svg t="1758520778600" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="6968" xmlns:xlink="http://www.w3.org/1999/xlink" width="200" height="200"><path d="M224 149.28a75.2 75.2 0 0 0-79.04 80A75.04 75.04 0 0 0 224 307.36a76.96 76.96 0 0 0 80-78.4 76.96 76.96 0 0 0-80-79.68zM878.72 874.72V575.04c0-148.8-74.08-216.96-172.96-216.96a176 176 0 0 0-149.28 80h-3.04l-6.88-69.12H416c1.92 44.48 4 98.08 4 161.12v344.64h150.24V583.36A112 112 0 0 1 576 544a80 80 0 0 1 76-58.88c54.4 0 76.16 44.48 76.16 109.6v280zM149.28 369.44h150.24v505.28H149.28z" fill="#828286" p-id="6969"></path></svg></a>
+			<a href="https://www.youtube.com/@StreamaxMDVR" target="_blank"><svg t="1758520803422" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="7968" xmlns:xlink="http://www.w3.org/1999/xlink" width="200" height="200"><path d="M1003.2 265.6c-11.2-44.8-46.4-78.4-91.2-91.2-80-20.8-400-20.8-400-20.8s-320 0-400 20.8c-44.8 11.2-78.4 46.4-91.2 91.2C0 345.6 0 512 0 512s0 166.4 20.8 246.4c11.2 44.8 46.4 78.4 91.2 91.2 80 20.8 400 20.8 400 20.8s320 0 400-20.8c44.8-11.2 78.4-46.4 91.2-91.2C1024 678.4 1024 512 1024 512s0-166.4-20.8-246.4z m-593.6 400V358.4L675.2 512l-265.6 153.6z" fill="#828286" p-id="7969"></path></svg></a>
+		</div>
+	</div>
+	<div class="footer_bottom mt55">
+		<div class="f_logo mb45"><a href="/"><img src="../white_headerFooter/img/logoF.png" alt=""></a></div>
+		<div class="a fnt16"><a href="/category/cookie-policy.html">Cookie Policy</a><a href="/privacy.html">Privacy Policy</a><a href="/category/product-policy.html">Product Policy</a><a href="/category/service-agreement.html">Service Agreement</a></div>
+		<div class="p fnt14">Copyright 2014-2025 Streamax Technology Co.,Ltd</div>
+	</div>
+	</div>
+	<div style="font-size:14px;color:#747474;text-align:center;"><a href="https://beian.miit.gov.cn" target="_blank" style="color:#747474;">粤ICP备10239636号</a></div>
+</footer>
+
+	<script src="../white_headerFooter/js/jquery-3.5.1.js"></script>
+	<script src="../white_headerFooter/js/gsap3.12.2.min.js"></script>
+	<script src="../white_headerFooter/js/ScrollTrigger.min.js"></script>
+	<script src="../white_headerFooter/js/swiper-bundle.min.js"></script>
+	<script src="../white_headerFooter/js/base.js"></script>
+	<script src="../white_headerFooter/js/header.js"></script>
+
+	<script>
+		(function () {
+			"use strict";
+
+			var formView = document.getElementById("preference-form-view");
+			var form = document.getElementById("preference-form");
+			var pauseButton = document.getElementById("pause-button");
+			var unsubscribeButton = document.getElementById("unsubscribe-button");
+			var retryButton = document.getElementById("retry-button");
+			var formMessage = document.getElementById("form-message");
+			var statusAnnouncer = document.getElementById("status-announcer");
+			var resultViews = document.querySelectorAll(".result-view");
+			var durationInputs = document.querySelectorAll('input[name="pause_duration"]');
+			var optionalLink = document.getElementById("optional-preference-link");
+			var managePreferencesLink = document.getElementById("manage-preferences-link");
+			var isSubmitting = false;
+
+			function isResolvedUrl(value) {
+				return value && value.indexOf("{{") === -1;
+			}
+
+			if (isResolvedUrl(managePreferencesLink.getAttribute("href"))) {
+				optionalLink.hidden = false;
+			}
+
+			Array.prototype.forEach.call(durationInputs, function (input) {
+				input.addEventListener("change", function () {
+					pauseButton.disabled = false;
+					formMessage.textContent = "";
+				});
+			});
+
+			function setButtonLoading(button, isLoading, loadingLabel, defaultLabel) {
+				button.disabled = isLoading;
+				button.setAttribute("aria-busy", String(isLoading));
+				button.querySelector(".button-label").textContent = isLoading ? loadingLabel : defaultLabel;
+			}
+
+			function resetButtonStates() {
+				var selected = form.querySelector('input[name="pause_duration"]:checked');
+				pauseButton.disabled = !selected;
+				pauseButton.setAttribute("aria-busy", "false");
+				pauseButton.querySelector(".button-label").textContent = "Pause Marketing Emails";
+				unsubscribeButton.disabled = false;
+				unsubscribeButton.setAttribute("aria-busy", "false");
+				unsubscribeButton.querySelector(".button-label").textContent = "Unsubscribe";
+			}
+
+			function showResult(viewId) {
+				formView.hidden = true;
+				Array.prototype.forEach.call(resultViews, function (view) {
+					view.classList.remove("is-visible");
+				});
+				var activeView = document.getElementById(viewId);
+				activeView.classList.add("is-visible");
+				activeView.focus();
+			}
+
+			function showForm() {
+				Array.prototype.forEach.call(resultViews, function (view) {
+					view.classList.remove("is-visible");
+				});
+				formView.hidden = false;
+				formMessage.textContent = "";
+				resetButtonStates();
+				document.getElementById("page-title").focus({ preventScroll: true });
+			}
+
+			async function pauseMarketingUpdates(payload) {
+				/*
+				 * Backend integration placeholder.
+				 * Replace this function body with a same-origin POST request.
+				 * The server should identify the contact through an HttpOnly session
+				 * established by the signed email link. Do not expose contact_token
+				 * in the DOM, JavaScript configuration, logs, or query parameters.
+				 */
+				await new Promise(function (resolve) { window.setTimeout(resolve, 650); });
+				return { resumeDate: "{{resume_date}}" };
+			}
+
+			async function unsubscribeFromMarketingEmails() {
+				/*
+				 * Backend integration placeholder.
+				 * Replace this function body with a same-origin POST request.
+				 * The server should perform an idempotent unsubscribe and return
+				 * a success response even when the request has already been applied.
+				 */
+				await new Promise(function (resolve) { window.setTimeout(resolve, 650); });
+				return { success: true };
+			}
+
+			form.addEventListener("submit", async function (event) {
+				event.preventDefault();
+				if (isSubmitting) return;
+
+				var selected = form.querySelector('input[name="pause_duration"]:checked');
+				if (!selected) {
+					formMessage.textContent = "Select a pause duration to continue.";
+					durationInputs[0].focus();
+					return;
+				}
+
+				isSubmitting = true;
+				formMessage.textContent = "";
+				setButtonLoading(pauseButton, true, "Updating Preferences...", "Pause Marketing Emails");
+				unsubscribeButton.disabled = true;
+				statusAnnouncer.textContent = "Updating your email preferences.";
+
+				try {
+					var result = await pauseMarketingUpdates({ pauseDuration: selected.value });
+					document.getElementById("resume-date").textContent = result.resumeDate || "{{resume_date}}";
+					showResult("pause-success");
+					statusAnnouncer.textContent = "Your Streamax updates are paused.";
+				} catch (error) {
+					showResult("error-view");
+					statusAnnouncer.textContent = "We couldn’t update your preferences.";
+				} finally {
+					isSubmitting = false;
+					resetButtonStates();
+				}
+			});
+
+			unsubscribeButton.addEventListener("click", async function () {
+				if (isSubmitting) return;
+
+				isSubmitting = true;
+				formMessage.textContent = "";
+				setButtonLoading(unsubscribeButton, true, "Unsubscribing...", "Unsubscribe");
+				pauseButton.disabled = true;
+				statusAnnouncer.textContent = "Updating your email preferences.";
+
+				try {
+					await unsubscribeFromMarketingEmails();
+					showResult("unsubscribe-success");
+					statusAnnouncer.textContent = "You’ve been unsubscribed.";
+				} catch (error) {
+					showResult("error-view");
+					statusAnnouncer.textContent = "We couldn’t update your preferences.";
+				} finally {
+					isSubmitting = false;
+					resetButtonStates();
+				}
+			});
+
+			retryButton.addEventListener("click", showForm);
+		}());
+	</script>
+
+</body>
+
+</html>
